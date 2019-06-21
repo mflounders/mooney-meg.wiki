@@ -1,3 +1,5 @@
 Welcome to the Mooney-MEG wiki!
 
-* Folder Structure
+* Review the folder structure
+
+
